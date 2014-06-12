@@ -7,7 +7,7 @@ WordPress SEO is using Travis CI to run its tests after every commit. Should you
 1. Open a terminal and navigate to the plugin root folder, `/wp-content/plugins/wordpress-seo`
 1. Run `bash tests.sh`. 
 
-The script will then download the WordPress development suite, activate the plugin and run PHPUnit with the configuration included in the `phpunit.xml` file. It will also download and install PHP_CodeSniffer and check the code against the WordPress Code Standard.
+The script will then download the WordPress development suite, activate the plugin and run PHPUnit with the configuration included in the `phpunit.xml` file. It will also download and install [PHP_CodeSniffer](http://pear.php.net/package/PHP_CodeSniffer/) and check the code against the WordPress Code Standard.
 
 ### Environment variables
 After running the `tests.sh` script it will ask you for the following environment variables to test against.
