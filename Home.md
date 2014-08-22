@@ -4,5 +4,6 @@ Looking for one of the following?
 
 - [General usage of the WordPress SEO repository.](https://github.com/Yoast/wordpress-seo/blob/master/README.md)
 - [Contributing to WordPress SEO](https://github.com/yoast/wordpress-seo/blob/master/CONTRIBUTING.md)
+- [Downloading the development version of WordPress SEO](https://github.com/Yoast/wordpress-seo/wiki/Downloading-WordPress-SEO-development-version)
 - [Running PHPUnit tests locally](https://github.com/Yoast/wordpress-seo/wiki/Running-tests)
-
+- [Grunt Usage](https://github.com/Yoast/wordpress-seo/wiki/Grunt-usage)
