@@ -40,7 +40,7 @@ composer install
 
 If working copy is switched to a different branch `composer install` can be used again to switch state of dependencies accordingly.
 
-### Updating dependencies in Git checkout
+### Updating state of dependencies
 
 Composer tracks the state of the project in `composer.lock` file. Install will always reproduce that state, ensuring developers have consistent shared access to it.
 
