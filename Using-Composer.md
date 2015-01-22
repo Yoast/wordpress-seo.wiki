@@ -30,7 +30,7 @@ composer create-project yoast/wordpress-seo
 
 ### Setting up development copy
 
-The following command will set up development branch of the project, with version control copies of components.
+The following command will set up development branch of the project, with copies of components checked out from version control.
 
 ```bash
 composer create-project yoast/wordpress-seo:dev-trunk --prefer-source --keep-vcs
