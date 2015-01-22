@@ -21,11 +21,19 @@ PHP 5.3+ is required to run Composer itself, but resulting WordPress SEO project
 The following command will run a full process to:
 
 1. retrieve WordPress SEO code (at latest stable version)
-2. library dependencies
+2. retrieve library dependencies
 3. build a working plugin instance
 
 ```bash
 composer create-project yoast/wordpress-seo
+```
+
+### Setting up development copy
+
+The following command will set up development branch of the project, with version control copies of components.
+
+```bash
+composer create-project yoast/wordpress-seo:dev-trunk --prefer-source --keep-vcs
 ```
 
 ### Installing dependencies in Git checkout
