@@ -1,5 +1,3 @@
-:warning: **This document describes upcoming features and procedures**, still being worked on.
-
 ## Introduction
 
 [Composer](https://getcomposer.org/) is a dependency manager for PHP projects. It is a command line utility, easy to install and use.
