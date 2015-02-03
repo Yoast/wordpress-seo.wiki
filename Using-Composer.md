@@ -79,7 +79,9 @@ The following command will build the plugin, as its meant to be distributed to e
  - produce autoload, optimized for production environment
 
 ```bash
-composer create-project yoast/wordpress-seo --no-dev --prefer-dist --optimize-autoload
+composer create-project yoast/wordpress-seo --no-dev --prefer-dist
+cd wordpress-seo
+composer dump-autoload --optimize
 ```
 
 `archive` command can be further used to produce a compressed package:
