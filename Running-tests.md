@@ -1,6 +1,27 @@
-### Running the WordPress SEO Test Suite
+# Running the WordPress SEO Test Suite
 
 WordPress SEO is using Travis CI to run its tests after every commit. Should you want to run the WordPress SEO in your local development area you can take the following steps.
+
+## Running via command line
+
+### Installation
+
+Make sure you have [Composer](https://getcomposer.org/doc/00-intro.md#system-requirements) and [PHPUnit](http://phpunit.de/manual/current/en/installation.html) installed.
+
+1. Set up the WordPress core test environment, following [Automated Testing instructions in the Core Handbook](https://make.wordpress.org/core/handbook/automated-testing/).
+2. Set up the development copy of the plugin, following [setting up development copy instructions in the wiki](https://github.com/Yoast/wordpress-seo/wiki/Using-Composer#setting-up-development-copy)
+3. Run `composer config-yoastcs` in the plugin's directory to set up PHP Code Sniffer settings.
+
+### Execution
+
+The following commands should now be used in plugin's directory:
+
+ - `phpunit -c phpunit.xml` will run unit tests
+ - `vendor/bin/phpcs` will run code style check
+
+## Running via PhpStorm
+
+## Running via test script (_TODO outdated_)
 
 1. Make sure you're on a (virtual) machine with PHP, MySQL, PEAR, [PHPUnit](http://phpunit.de/manual/current/en/installation.html) and [Git](http://git-scm.com/book/en/Getting-Started-Installing-Git) installed.
 1. Open a terminal and navigate to the plugin root folder, `/wp-content/plugins/wordpress-seo`
@@ -9,7 +30,7 @@ WordPress SEO is using Travis CI to run its tests after every commit. Should you
 
 The script will then download the WordPress development suite, activate the plugin and run PHPUnit with the configuration included in the `phpunit.xml` file. It will also download and install [PHP_CodeSniffer](http://pear.php.net/package/PHP_CodeSniffer/) to check the code against the WordPress Code Standard.
 
-### Environment variables
+### Script environment variables
 After running the `tests.sh` script it will ask you for the following environment variables to test against.
 
 **WP_MULTISITE**
