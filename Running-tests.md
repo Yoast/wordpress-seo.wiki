@@ -8,7 +8,7 @@ WordPress SEO is using Travis CI to run its tests after every commit. Should you
 
 Make sure you have [Composer](https://getcomposer.org/doc/00-intro.md#system-requirements) and [PHPUnit](http://phpunit.de/manual/current/en/installation.html) installed.
 
-1. Set up the WordPress core test environment, following [Automated Testing instructions in the Core Handbook](https://make.wordpress.org/core/handbook/automated-testing/).
+1. Set up the WordPress core test environment, following [Automated Testing instructions in the Core Handbook](https://make.wordpress.org/core/handbook/automated-testing/)
 2. Set up the development copy of the plugin, following [setting up development copy instructions in the wiki](https://github.com/Yoast/wordpress-seo/wiki/Using-Composer#setting-up-development-copy)
 3. Run `composer config-yoastcs` in the plugin's directory to set up PHP Code Sniffer settings.
 
@@ -36,7 +36,7 @@ The following commands should now be used in plugin's directory:
 2. Enable _Settings_ > _Editor_ > _Inspections_ > _PHP_ > _PHPCodeSniffer validation_
   1. Set _Severity_ to _Error_
   2. Set _Show warning as_ to desired level
-  3. Set _Coding standard_ to Yoast
+  3. Set _Coding standard_ to _Yoast_ (make sure you had run `composer config-yoastcs` before this)
 
 You will see results inline, together with other inspections.
 
