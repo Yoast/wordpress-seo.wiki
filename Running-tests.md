@@ -21,6 +21,25 @@ The following commands should now be used in plugin's directory:
 
 ## Running via PhpStorm
 
+### PHPUnit
+
+1. Set up PHPUnit support, following [instructions in documentation](https://www.jetbrains.com/phpstorm/help/enabling-phpunit-support.html).
+2. Create new run configuration via: _Run_ > _Edit Configurations_ > _Add New Configuration_ > _PHPUnit_
+3. Set _Test Scope_ to _Defined in the configuration file_
+4. Enable _Use alternative configuration file_ and point to `wordpress-seo/phpunit.xml` file location
+5. Save configuration
+6. Run configuration via _Run_ menu
+
+### PHP Code Sniffer
+
+1. Configure _Settings_ > _Languages & Frameworks_ > _PHP_ > _Code Sniffer_ > _PHP Code Sniffer (phpcs) path_ to point to `vendor/bin/phpcs` in the plugin.
+2. Enable _Settings_ > _Editor_ > _Inspections_ > _PHP_ > _PHPCodeSniffer validation_
+  1. Set _Severity_ to _Error_
+  2. Set _Show warning as_ to desired level
+  3. Set _Coding standard_ to Yoast
+
+You will see results inline, together with other inspections.
+
 ## Running via test script (_TODO outdated_)
 
 1. Make sure you're on a (virtual) machine with PHP, MySQL, PEAR, [PHPUnit](http://phpunit.de/manual/current/en/installation.html) and [Git](http://git-scm.com/book/en/Getting-Started-Installing-Git) installed.
