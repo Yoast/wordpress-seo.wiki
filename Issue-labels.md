@@ -21,6 +21,6 @@ Name|Meaning
 Name|Meaning
 ---|---
 **scheduled**|Scheduled to be worked on.
-**in progress**|Work currently in progress.
+**in-progress**|Work currently in progress.
 **code-review**|Awaits review of code.
 **acceptance**|Reviewed and awaits merge.
