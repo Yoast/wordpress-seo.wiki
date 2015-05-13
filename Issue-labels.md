@@ -13,6 +13,8 @@ Name|Meaning
 **question**|Inquiry or discussion about mechanics of code.
 **Compatibility**|Involves third party products.
 **Has patch**|There is a pull request with a fix.
+**language**|Related to translation of strings.
+**i18n**|Related to technical side of making strings in code translatable.
 
 ## Waffle status labels
 
