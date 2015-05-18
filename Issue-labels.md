@@ -25,4 +25,4 @@ Name|Meaning
 **scheduled**|Scheduled to be worked on.
 **in-progress**|Work currently in progress.
 **code-review**|Awaits review of code.
-**acceptance**|Reviewed and awaits merge.
+**acceptance**|Awaits acceptance testing.
