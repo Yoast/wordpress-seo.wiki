@@ -33,10 +33,20 @@ The following commands should now be used in plugin's directory:
 ### PHP Code Sniffer
 
 1. Configure _Settings_ > _Languages & Frameworks_ > _PHP_ > _Code Sniffer_ > _PHP Code Sniffer (phpcs) path_ to point to `vendor/bin/phpcs` in the plugin.
-2. Enable _Settings_ > _Editor_ > _Inspections_ > _PHP_ > _PHPCodeSniffer validation_
+2. Enable _Settings_ > _Editor_ > _Inspections_ > _PHP_ > _PHP Code Sniffer validation_
   1. Set _Severity_ to _Error_
   2. Set _Show warning as_ to desired level
   3. Set _Coding standard_ to _Yoast_ (make sure you had run `composer config-yoastcs` before this)
+
+You will see results inline, together with other inspections.
+
+### PHP Mess Detector
+
+1. Configure _Settings_ > _Languages & Frameworks_ > _PHP_ > _Mess Detector_ > _PHP Mess Detector (phpmd) path_ to point to `vendor/bin/phpmd` in the plugin.
+2. Enable _Settings_ > _Editor_ > _Inspections_ > _PHP_ > _PHP Mess Detector validation_
+  1. Set _Severity_ to desired level
+  2. Disable all _Options_
+  3. Add _Custom ruleset_, pointing to `vendor/yoast/yoastcs/phpmd.xml`
 
 You will see results inline, together with other inspections.
 
