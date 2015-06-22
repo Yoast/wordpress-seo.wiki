@@ -6,5 +6,5 @@ Looking for one of the following?
 - [Contributing to WordPress SEO](https://github.com/yoast/wordpress-seo/blob/master/CONTRIBUTING.md)
   - [Issue labels](https://github.com/Yoast/wordpress-seo/wiki/Issue-labels)
 - [Using Composer with WordPress SEO](https://github.com/Yoast/wordpress-seo/wiki/Using-Composer)
-- [Running PHPUnit tests locally](https://github.com/Yoast/wordpress-seo/wiki/Running-tests)
+- [Running tests and code quality checks locally](https://github.com/Yoast/wordpress-seo/wiki/Running-tests)
 - [Grunt Usage](https://github.com/Yoast/wordpress-seo/wiki/Grunt-usage)
