@@ -50,6 +50,12 @@ You will see results inline, together with other inspections.
 
 You will see results inline, together with other inspections.
 
+## Running Laps performance profiler
+
+1. Install [Laps](https://github.com/Rarst/laps) plugin into WordPress installation, [with Composer](https://github.com/Rarst/laps#installation) or [built release download](https://github.com/Rarst/laps/releases)
+2. The Laps output in WordPress Toolbar will show performance breakdown of current page
+3. Laps has dedicated set of events for Yoast plugins (work in progress), events can be pull requested to [`Yoast_Events`](https://github.com/Rarst/laps/blob/master/src/class-yoast-events.php) class or suggested on [issue tracker](https://github.com/Rarst/laps/issues)
+
 ## Running via test script (_TODO outdated_)
 
 1. Make sure you're on a (virtual) machine with PHP, MySQL, PEAR, [PHPUnit](http://phpunit.de/manual/current/en/installation.html) and [Git](http://git-scm.com/book/en/Getting-Started-Installing-Git) installed.
