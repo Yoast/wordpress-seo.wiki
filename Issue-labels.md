@@ -15,6 +15,7 @@ Name|Meaning
 **Has patch**|There is a pull request with a fix.
 **language**|Related to translation of strings.
 **i18n**|Related to technical side of making strings in code translatable.
+**JavaScript**|Specific to client–side JavaScript code.
 
 ## Waffle status labels
 
