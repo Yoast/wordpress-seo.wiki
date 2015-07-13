@@ -8,7 +8,7 @@ Name|Meaning
 ---|---
 **bug**|Acknowledged as bug to be fixed.
 **enhancement**|Describes future enhancements to be discussed and implemented.
-**duplicate**|Duplicate of earlier existing one.
+**duplicate**|Duplicate of another (earlier or better covered) existing issue.
 **invalid**|Unrelated to the scope of GitHub tracker.
 **question**|Inquiry or discussion about mechanics of code.
 **Compatibility**|Involves third party products.
