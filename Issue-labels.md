@@ -16,6 +16,7 @@ Name|Meaning
 **language**|Related to translation of strings.
 **i18n**|Related to technical side of making strings in code translatable.
 **JavaScript**|Specific to client–side JavaScript code.
+**Wait for feedback**|Needs response and/or additional information to proceed.
 
 ## Waffle status labels
 
