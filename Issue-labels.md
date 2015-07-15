@@ -11,12 +11,12 @@ Name|Meaning
 **duplicate**|Duplicate of another (earlier or better covered) existing issue.
 **invalid**|Unrelated to the scope of GitHub tracker.
 **question**|Inquiry or discussion about mechanics of code.
-**Compatibility**|Involves third party products.
-**Has patch**|There is a pull request with a fix.
+**compatibility**|Involves third party products.
+**has patch**|There is a pull request with a fix.
 **language**|Related to translation of strings.
 **i18n**|Related to technical side of making strings in code translatable.
-**JavaScript**|Specific to client–side JavaScript code.
-**Wait for feedback**|Needs response and/or additional information to proceed.
+**javascript**|Specific to client–side JavaScript code.
+**wait for feedback**|Needs response and/or additional information to proceed.
 
 ## Waffle status labels
 
