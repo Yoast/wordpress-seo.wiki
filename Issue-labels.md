@@ -27,4 +27,5 @@ Name|Meaning
 **scheduled**|Scheduled to be worked on.
 **in-progress**|Work currently in progress.
 **code-review**|Awaits review of code.
+**ui-review**|Awaits review of UI (including strings).
 **acceptance**|Awaits acceptance testing.
