@@ -17,6 +17,7 @@ Name|Meaning
 **i18n**|Related to technical side of making strings in code translatable.
 **javascript**|Specific to client–side JavaScript code.
 **wait for feedback**|Needs response and/or additional information to proceed.
+**interns**|These are issues that could be picked up by Yoast interns.
 
 ## Waffle status labels
 
