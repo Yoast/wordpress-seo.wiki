@@ -30,6 +30,12 @@ The following commands should now be used in plugin's directory:
 5. Save configuration
 6. Run configuration via _Run_ menu
 
+#### PHPUnit with code coverage
+
+1. Follow instructions for normal PHPUnit setup
+2. Make sure you have Xdebug PHP extension enabled with `xdebug.coverage_enable` and `xdebug.extended_info`
+3. Run configuration via _Run_ menu > _Run [configuration name] with coverage..._
+
 ### PHP Code Sniffer
 
 1. Configure _Settings_ > _Languages & Frameworks_ > _PHP_ > _Code Sniffer_ > _PHP Code Sniffer (phpcs) path_ to point to `vendor/bin/phpcs` in the plugin.
