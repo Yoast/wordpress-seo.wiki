@@ -18,6 +18,7 @@ Name|Meaning
 **javascript**|Specific to client–side JavaScript code.
 **wait for feedback**|Needs response and/or additional information to proceed.
 **interns**|These are issues that could be picked up by Yoast interns.
+**blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
 
 ## Waffle status labels
 
