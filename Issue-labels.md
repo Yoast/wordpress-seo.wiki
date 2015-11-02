@@ -24,6 +24,7 @@ Name|Meaning
 **has patch**|There is a pull request with a fix.
 **wait for feedback**|Needs response and/or additional information to proceed.
 **needs decision**|These are issues that need some decision for direction to take.
+**needs refresh**|These are stale issues that need some update or new discussion.
 **blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
 
 ## Waffle status labels
@@ -33,7 +34,8 @@ Name|Meaning
 Name|Meaning
 ---|---
 **scheduled**|Scheduled to be worked on.
-**in-progress**|Work currently in progress.
+**community-patch**|Pull request contributed by community.
+**development**|Work currently in progress.
 **needs-code-review**|Awaits someone to start code review.
 **code-review**|Code review being performed.
 **ui-review**|Awaits review of UI (including strings).
