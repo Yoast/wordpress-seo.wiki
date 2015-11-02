@@ -2,7 +2,7 @@ GitHub repository uses number of labels, in additional to default set.
 
 The [labels currently in use](https://github.com/Yoast/wordpress-seo/labels) are the following.
 
-## Issue state labels
+## Issue type labels
 
 Name|Meaning
 ---|---
@@ -11,21 +11,20 @@ Name|Meaning
 **duplicate**|Duplicate of another (earlier or better covered) existing issue.
 **invalid**|Unrelated to the scope of GitHub tracker.
 **question**|Inquiry or discussion about mechanics of code.
-**has patch**|There is a pull request with a fix.
-**wait for feedback**|Needs response and/or additional information to proceed.
-**needs decision**|These are issues that need some decision for direction to take.
-**interns**|These are issues that could be picked up by Yoast interns.
-**blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
-
-## Issue type labels
-
-Name|Meaning
----|---
 **compatibility**|Involves third party products.
 **language**|Related to translation of strings.
 **i18n**|Related to technical side of making strings in code translatable.
 **javascript**|Specific to client–side JavaScript code.
+**interns**|These are issues that could be picked up by Yoast interns.
 
+## Issue state labels
+
+Name|Meaning
+---|---
+**has patch**|There is a pull request with a fix.
+**wait for feedback**|Needs response and/or additional information to proceed.
+**needs decision**|These are issues that need some decision for direction to take.
+**blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
 
 ## Waffle status labels
 
