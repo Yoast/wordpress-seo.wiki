@@ -22,11 +22,11 @@ Name|Meaning
 
 Name|Meaning
 ---|---
-**has patch**|There is a pull request with a fix.
 **wait for feedback**|Needs response and/or additional information to proceed.
 **needs decision**|These are issues that need some decision for direction to take.
 **needs refresh**|These are stale issues that need some update or new discussion.
 **blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
+**has patch**|There is a pull request with a fix.
 
 ## Waffle status labels
 
