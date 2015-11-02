@@ -2,7 +2,7 @@ GitHub repository uses number of labels, in additional to default set.
 
 The [labels currently in use](https://github.com/Yoast/wordpress-seo/labels) are the following.
 
-## Issue type and state labels
+## Issue state labels
 
 Name|Meaning
 ---|---
@@ -11,14 +11,20 @@ Name|Meaning
 **duplicate**|Duplicate of another (earlier or better covered) existing issue.
 **invalid**|Unrelated to the scope of GitHub tracker.
 **question**|Inquiry or discussion about mechanics of code.
-**compatibility**|Involves third party products.
 **has patch**|There is a pull request with a fix.
+**wait for feedback**|Needs response and/or additional information to proceed.
+**needs decision**|These are issues that need some decision for direction to take.
+**interns**|These are issues that could be picked up by Yoast interns.
+**blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
+
+## Issue type labels
+
+---|---
+**compatibility**|Involves third party products.
 **language**|Related to translation of strings.
 **i18n**|Related to technical side of making strings in code translatable.
 **javascript**|Specific to client–side JavaScript code.
-**wait for feedback**|Needs response and/or additional information to proceed.
-**interns**|These are issues that could be picked up by Yoast interns.
-**blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
+
 
 ## Waffle status labels
 
@@ -28,6 +34,8 @@ Name|Meaning
 ---|---
 **scheduled**|Scheduled to be worked on.
 **in-progress**|Work currently in progress.
-**code-review**|Awaits review of code.
+**needs-code-review**|Awaits someone to start code review.
+**code-review**|Code review being performed.
 **ui-review**|Awaits review of UI (including strings).
-**acceptance**|Awaits acceptance testing.
+**needs-acceptance**|Awaits someone to start acceptance testing.
+**acceptance**|Acceptance testing being performed.
