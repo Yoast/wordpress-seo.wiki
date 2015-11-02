@@ -19,6 +19,7 @@ Name|Meaning
 
 ## Issue type labels
 
+Name|Meaning
 ---|---
 **compatibility**|Involves third party products.
 **language**|Related to translation of strings.
