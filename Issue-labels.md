@@ -39,6 +39,5 @@ Name|Meaning
 **in-progress**|Work currently in progress.
 **needs-code-review**|Awaits someone to start code review.
 **code-review**|Code review being performed.
-**ui-review**|Awaits review of UI (including strings).
 **needs-acceptance**|Awaits someone to start acceptance testing.
 **acceptance**|Acceptance testing being performed.
