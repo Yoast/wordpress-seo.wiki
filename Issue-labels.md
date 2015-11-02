@@ -16,6 +16,7 @@ Name|Meaning
 **i18n**|Related to technical side of making strings in code translatable.
 **javascript**|Specific to client–side JavaScript code.
 **interns**|These are issues that could be picked up by Yoast interns.
+ |More labels are used to indicate specific functionality issue is related to, e.g. **breadcrumbs**.
 
 ## Issue state labels
 
