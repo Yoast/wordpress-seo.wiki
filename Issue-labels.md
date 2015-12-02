@@ -36,7 +36,7 @@ Name|Meaning
 ---|---
 **scheduled**|Scheduled to be worked on.
 **community-patch**|Pull request contributed by community.
-**in-progress**|Work currently in progress.
+**development**|Work currently in progress.
 **needs-code-review**|Awaits someone to start code review.
 **code-review**|Code review being performed.
 **needs-acceptance**|Awaits someone to start acceptance testing.
