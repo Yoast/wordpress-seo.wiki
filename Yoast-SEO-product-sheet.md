@@ -128,7 +128,7 @@ For content & readability analysis, we've built a tool called [YoastSEO.js](http
 YoastSEO.js also contains a Google snippet editor which contains a preview of how the page will (probably) be displayed in Google search and an editor in which users can edit the title, slug and meta description intuitively.
 
 Snippet editor
-![Desktop snippet editor](https://review.yoast.com/uploads/Desktop_snippet_200F8CFC.png)
+![Desktop snippet editor](https://review.yoast.com/uploads/Edit_Post_‹_Yoast_—_WordPress_200F8EC7.png)
 
 These two UI elements should be integrated into the content editing experience and should update in a realtime or semi-realtime manner. For inspiration, implementors are recommended to take a look at how these elements are integrated in [Yoast SEO for WordPress](https://wordpress.org/plugins/wordpress-seo/).
 
