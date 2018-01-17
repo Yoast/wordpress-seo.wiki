@@ -119,15 +119,23 @@ Optionally, we might also want to include a few options for setting the robots m
  - `nosnippet`
 - As an advanced user, I need to be able to set the `canonical` url for every page.
 
-#### Content analysis
+#### Content & Readability analysis
 
-For content analysis, we've built a tool called [YoastSEO.js](https://github.com/Yoast/YoastSEO.js). It's able to analyze content for a whole range of SEO and accessibility checks.
+For content & readability analysis, we've built a tool called [YoastSEO.js](https://github.com/Yoast/YoastSEO.js). It's able to analyze content for a whole range of SEO, accessibility and readability checks.
 
-![content analysis](https://github.com/Yoast/YoastSEO.js/raw/develop/images/assessment.png?raw=true)
+Example of the SEO & accessibility checks
+![SEO & Accessibility Analysis](https://review.yoast.com/uploads/SEO_analysis_200F8B43.png)
 
-YoastSEO.js also contains a Google snippet editor which contains a preview of how the page will (probably) be displayed in Google search and an editor in which users can edit the title, slug and metadescription intuitively.
+Example of the readability checks
+![Readability checks](https://review.yoast.com/uploads/Readability_200F8C25.png)
 
-![snippet preview](https://cdn-images.yoast.com/uploads/2016/02/Edit_Post_%E2%80%B9_clean_%E2%80%94_WordPress-1.png)
+YoastSEO.js also contains a Google snippet editor which contains a preview of how the page will (probably) be displayed in Google desktop or mobile search and an editor in which users can edit the title, slug and meta description intuitively.
+
+Snippet editor (desktop)
+![Desktop snippet editor](https://review.yoast.com/uploads/Desktop_snippet_200F8CFC.png)
+
+Snippet editor (mobile)
+![Mobile snippet editor](https://review.yoast.com/uploads/Mobile_snippet_200F8D31.png)
 
 These two UI elements should be integrated into the content editing experience and should update in a realtime or semi-realtime manner. For inspiration, implementors are recommended to take a look at how these elements are integrated in [Yoast SEO for WordPress](https://wordpress.org/plugins/wordpress-seo/).
 
