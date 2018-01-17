@@ -137,7 +137,7 @@ Snippet editor (desktop)
 Snippet editor (mobile)
 ![Mobile snippet editor](https://review.yoast.com/uploads/Edit_Post_‹_Yoast_—_WordPress_200F9224.png)
 
-These two UI elements should be integrated into the content editing experience and should update in a realtime or semi-realtime manner. For inspiration, implementors are recommended to take a look at how these elements are integrated in [Yoast SEO for WordPress](https://wordpress.org/plugins/wordpress-seo/).
+These UI elements should be integrated into the content editing experience and should update in a realtime or semi-realtime manner. For inspiration, implementors are recommended to take a look at how these elements are integrated in [Yoast SEO for WordPress](https://wordpress.org/plugins/wordpress-seo/).
 
 ### Structured metadata
 
