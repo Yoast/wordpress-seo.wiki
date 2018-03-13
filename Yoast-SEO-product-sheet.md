@@ -29,7 +29,7 @@ Some things need to work out of the box when the module is enabled.
 - Every page needs to have a rel="canonical" that defaults to its generated pretty url. See [rel=canonical: the ultimate guide](https://yoast.com/rel-canonical/) on Yoast.com.
 - The site needs to handle paginated content well. Paginated content should have `rel="next"` and/or `rel="prev"` tags. See [Google's documentation on paginated content](https://support.google.com/webmasters/answer/1663744?hl=en).
 - Searchresults and archive pages that should be public should have meta robots tags `noindex, follow`.
-- Category pages that are paginated should only index the first page, all the other pages should be `noindex, follow`.
+- Category pages that are paginated index all pages in the series (previous advice suggested that only the first page should be indexed).
 
 ### Onpage SEO and content analysis
 
