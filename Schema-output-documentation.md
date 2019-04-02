@@ -74,8 +74,6 @@ Like [Homepage](#homepage).
 
 Like [Single page](#single-page).
 
-- `WebPage`:
-	- `@type` becomes `SearchResultsPage`
 - `Article`:
    - `@id`: `<canonical>#article`
    - `isPartOf` - references `WebPage`
