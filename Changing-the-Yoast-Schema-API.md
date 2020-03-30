@@ -1,13 +1,17 @@
+# Changing the Yoast Schema API
+
 Due to the Yoast SEO indexable project using an entirely new namespaced Dependency Injection architecture, we've had to change some of our Schema API. All your existing integrations still work as we've made them backwards compatible, but we ask that you please update to the new code when you can. In this post I will explain the changes we made.
 
-Overall, there are four important changes:
+## Changes to the API
+
+Overall, there are four important changes. All your old code still works, as we've added full backwards compatibility. However, that code will start throwing deprecation notices. The good news is, these changes are fairly simple and will make life easier in the long run.
 
 * We've changed the interface from a PHP interface to an abstract class.
-* Schema IDs for existing pieces should be gotten from a new helper class `ID_Helper`.
+* Schema IDs for existing pieces should be gotten from a new class `Schema_Ids`.
 * We've changed how you generate Schema image tags.
 * If you were extending our existing classes, they have moved.
 
-## `WPSEO_Graph_Piece` becomes `Abstract_Schema_Piece`
+### `WPSEO_Graph_Piece` becomes `Abstract_Schema_Piece`
 
 If you were implementing your own graph pieces and adding them with the , you probably had something like this:
 
@@ -18,63 +22,69 @@ class YoastCon implements \WPSEO_Graph_Piece {
 You should replace this with:
 
 ```php
-class YoastCon extends \Yoast\WP\SEO\Generators\Schema\Abstract_Schema_Piece {
+use \Yoast\WP\SEO\Generators\Schema\Abstract_Schema_Piece;
+
+class YoastCon extends Abstract_Schema_Piece {
 ```
 
-The function signatures have _slightly_ changed: both the `is_needed` and the `generate` function now have a required parameter called `$context` of type `Meta_Tags_Context`. The full namespace for that type is `\Yoast\WP\SEO\Context\Meta_Tags_Context`.
+This `Abstract_Schema_Piece` is an abstract, and not an interface, because it has two public properties: `$context` and `$helpers`. These are filled magically and can be used to obtain important data.
 
 
-## `WPSEO_Schema_IDs` becomes `ID_Helper`
+### `WPSEO_Schema_IDs` becomes `Schema_Ids`
 
-The Schema ID helper class has moved, it's now called `ID_Helper`, full namespace `Yoast\WP\SEO\Helpers\Schema\ID_Helper`. This is simply a case of importing that class and then search & replacing all your code, so `WPSEO_Schema_IDs::PERSON_LOGO_HASH` becomes `ID_Helper::PERSON_LOGO_HASH`.
+The Schema ID helper class has moved, it's now called `Schema_Ids`, full namespace `Yoast\WP\SEO\Config\Schema_Ids`. This is simply a case of importing that class and then search & replacing all your code, so `WPSEO_Schema_IDs::PERSON_LOGO_HASH` becomes `Schema_Ids::PERSON_LOGO_HASH`.
 
-## `WPSEO_Schema_Image` changes
+### Schema image changes
 
 Instead of doing this:
 
 ```php
 $image_helper = new \WPSEO_Schema_Image( $context->canonical . '#product_image' );
-schema_image  = $image_helper->generate_from_attachment_id( $attachment_id );
+$schema_image = $image_helper->generate_from_attachment_id( $attachment_id );
 ```
 
-Now add this import statement at the top of your code:
+You can now simply do this:
 
 ```php
-use Yoast\WP\SEO\Helpers\Schema\Image_Helper;
+$image_helper = $this->helpers->schema->image->generate_from_attachment_id( $this->context->canonical . '#product_image', $attachment_id );
 ```
 
-And use it like this:
+The context, that is now of class `Meta_Tags_Context` is automatically exposed under `$this->context`. All the helpers you could need are under `$this->helpers`. As you can see, generating an image can be done using the `Yoast\WP\SEO\Helpers\Schema\Image_Helper` class, which is automatically available under `$this->helpers->schema->image`. You'll find that if you use a modern IDE like PHPStorm or Visual Studio Code, all of these auto expand for lots of coding convenience.
 
-```php
-$image_helper = YoastSEO()->classes->get( Image_Helper::class );
-$schema_image = $image-helper->generate_from_attachment_id( $context->canonical . '#product_image', $attachment_id );
-```
+Note that the Schema ID for the image has become a parameter on the function call instead of on the class constructor. 
 
-So the Schema ID for the image has become a parameter on the function call instead of on the class constructor. This means you can also re-use this image helper in later parts of your code.
-
-## Classes have moved
+### Classes have moved
 
 We've moved classes, according to the table below, and the signature of some of the functions within them have slightly changed, nine times out of ten to get a `Meta_Tags_Context` parameter.
 
-If you were, for instance, extending `WPSEO_Person`, that is now called `Yoast\WP\SEO\Generators\Schema\Person`. Because that class gets some of its helpers injected through Dependency Injection magic, we need slightly more work to set it up. Extending `Person` will now require this piece of code:
+If you were, for instance, extending `WPSEO_Person`, that is now called `Yoast\WP\SEO\Generators\Schema\Person`. Extending `Person` is as simple as this:
 
 ```php
+use Yoast\WP\SEO\Generators\Schema\Person;
+
 /**
  * Class Team_Member
  */
 class Team_Member extends Person {
-
-	/**
-	 * Team_Member constructor.
-	 */
-	public function __construct() {
-		$this->id = YoastSEO()->classes->get( ID_Helper::class );
-
-		$image        = YoastSEO()->classes->get( Image_Helper::class );
-		$schema_image = YoastSEO()->classes->get( Schema\Image_Helper::class );
-		$html         = YoastSEO()->classes->get( HTML_Helper::class );
-		parent::__construct( $image, $schema_image, $html );
-
-		// Your own code.
-	}
 ```
+
+The old versus new class names:
+
+| Old class name | New class name |
+|:-------------- |:-------------- |
+| `WPSEO_Graph_Piece` | Now an `abstract class` instead of an `interface`: `Abstract_Schema_Piece` |
+| `WPSEO_Schema_Article` | `Article` |
+| `WPSEO_Schema_Author` | `Author` |
+| `WPSEO_Schema_Breadcrumb` | `Breadcrumb` |
+| `WPSEO_Schema_Context` | `Meta_Tags_Context` automatically available under `$this->context` when you extend `Abstract_Schema_Piece` |
+| `WPSEO_Schema_FAQ` | `FAQ` |
+| `WPSEO_Schema_FAQ_Question_List` | Rolled up into `FAQ` |
+| `WPSEO_Schema_FAQ_Questions` | Rolled up into `FAQ` |
+| `WPSEO_Schema_HowTo` | `HowTo` |
+| `WPSEO_Schema_IDs` | `Schema_Ids` |
+| `WPSEO_Schema_Image` | Please use `$this->helpers->schema->image` |
+| `WPSEO_Schema_MainImage` | `Main_Image` |
+| `WPSEO_Schema_Organization` | `Organization` |
+| `WPSEO_Schema_Person` | `Person` |
+| `WPSEO_Schema_WebPage` | `WebPage` |
+| `WPSEO_Schema_Website` | `WebSite` |
