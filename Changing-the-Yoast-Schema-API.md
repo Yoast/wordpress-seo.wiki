@@ -1,5 +1,3 @@
-# Changing the Yoast Schema API
-
 Due to the Yoast SEO indexable project using an entirely new namespaced Dependency Injection architecture, we've had to change some of our Schema API. All your existing integrations still work as we've made them backwards compatible, but we ask that you please update to the new code when you can. In this post I will explain the changes we made.
 
 ## Changes to the API
