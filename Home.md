@@ -8,4 +8,4 @@ Looking for one of the following?
 - [Using Composer with Yoast SEO](https://github.com/Yoast/wordpress-seo/wiki/Using-Composer)
 - [Yoast SEO development tools, tests and code quality checks](https://github.com/Yoast/wordpress-seo/wiki/Running-tests)
 - [Grunt Usage](https://github.com/Yoast/wordpress-seo/wiki/Grunt-usage)
-w31rd0
+
