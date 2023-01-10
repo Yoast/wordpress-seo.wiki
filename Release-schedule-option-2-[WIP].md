@@ -20,17 +20,19 @@
 * RC date: Dec 23, 2022
 * Release date: Jan 24, 2023
 
-### 20.0 Free
+| **Free 20.0**                 	|                             	|
+|-------------------------------	|-----------------------------	|
+| Features                      	| Settings UI :partying_face: 	|
+| Bugs and smaller enhancements 	|                             	|
+| Team doing the release        	|                             	|
+| Marketing opportunities       	|                             	|
 
-| **20.0 Free**                      	|   	|
-|-----------------------------------	|---	|
-| **Features**                      	|   	|
-| **Bugs and smaller enhancements** 	|   	|
-| **Team doing the release**        	|   	|
-| **Marketing opportunities**       	|   	|
-
-### 20.0 Premium
-
+| **Premium 20.0**                 	|                             	|
+|-------------------------------	|-----------------------------	|
+| Features                      	| Settings UI :partying_face: 	|
+| Bugs and smaller enhancements 	|                             	|
+| Team doing the release        	|                             	|
+| Marketing opportunities       	|                             	|
 
 ***
 
