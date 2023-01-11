@@ -22,7 +22,7 @@ Lingo
 * 
 
 #### Bugs and smaller enhancements
-* https://github.com/Yoast/wordpress-seo/pull/19137
+- [ ] https://github.com/Yoast/wordpress-seo/pull/19137
 
 #### Team doing the release
 Lingo
