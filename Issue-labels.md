@@ -27,17 +27,3 @@ Name|Meaning
 **needs refresh**|These are stale issues that need some update or new discussion.
 **blocked**|These issues / pull requests depend on other issues to be closed or code to be merged elsewhere.
 **has patch**|There is a pull request with a fix.
-
-## Waffle status labels
-
-[Waffle page](https://waffle.io/yoast/wordpress-seo/) is used to track the progress on issues and uses special labels to integrate with GitHub.
-
-Name|Meaning
----|---
-**scheduled**|Scheduled to be worked on.
-**community-patch**|Pull request contributed by community.
-**development**|Work currently in progress.
-**needs-code-review**|Awaits someone to start code review.
-**code-review**|Code review being performed.
-**needs-acceptance**|Awaits someone to start acceptance testing.
-**acceptance**|Acceptance testing being performed.
